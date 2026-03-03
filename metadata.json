@@ -1,0 +1,9 @@
+{
+  "name": "RozgaarAI",
+  "description": "Smart Resume & Portfolio Builder for Pakistan's workforce. AI-powered bullet points, professional templates, and custom portfolios.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
